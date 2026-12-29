@@ -1,0 +1,762 @@
+
+/* ==============================
+   RESET & GLOBAL STYLE
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    font-family: "Montserrat", sans-serif;
+    background: #080808;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.main-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* ==============================
+   LEFT SECTION
+============================== */
+
+.left-section {
+    width: 58%;
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 45px 65px;
+
+    overflow: hidden;
+
+    background-image: url("https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* BACKGROUND OVERLAY */
+
+.background-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.90) 0%,
+        rgba(0, 0, 0, 0.65) 55%,
+        rgba(0, 0, 0, 0.30) 100%
+    );
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-family: "Cinzel", serif;
+    font-size: 38px;
+    font-weight: 600;
+
+    letter-spacing: 7px;
+
+    color: #d8b56a;
+}
+
+.logo span {
+    color: #ffffff;
+}
+
+.header p {
+    font-size: 9px;
+    letter-spacing: 5px;
+
+    margin-top: 8px;
+
+    color: #d2c09b;
+}
+
+
+/* ==============================
+   HERO CONTENT
+============================== */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 550px;
+}
+
+.hero-subtitle {
+    font-size: 10px;
+    letter-spacing: 4px;
+
+    color: #d8b56a;
+}
+
+.hero-content h1 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(42px, 5vw, 72px);
+
+    line-height: 1.2;
+    font-weight: 500;
+
+    margin: 25px 0;
+}
+
+.hero-content h1 span {
+    color: #d8b56a;
+}
+
+.hero-content p {
+    max-width: 400px;
+
+    color: #d0d0d0;
+
+    font-size: 13px;
+    line-height: 2;
+
+    font-weight: 300;
+}
+
+
+/* EXPLORE BUTTON */
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-top: 35px;
+    padding: 16px 27px;
+
+    border: 1px solid #d8b56a;
+
+    color: #d8b56a;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    transition: 0.4s;
+}
+
+.explore-btn span {
+    font-size: 17px;
+}
+
+.explore-btn:hover {
+    background: #d8b56a;
+    color: #080808;
+
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   LEFT FOOTER
+============================== */
+
+.left-footer {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #c5b58f;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   RIGHT SECTION
+============================== */
+
+.right-section {
+    width: 42%;
+    min-height: 100vh;
+
+    background: #0b0b0b;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 60px 65px;
+
+    position: relative;
+}
+
+
+/* ==============================
+   LOGIN WRAPPER
+============================== */
+
+.login-wrapper {
+    width: 100%;
+    max-width: 430px;
+
+    margin: auto;
+}
+
+
+/* ==============================
+   LOGIN HEADING
+============================== */
+
+.login-top {
+    margin-bottom: 45px;
+}
+
+.welcome-text {
+    font-size: 10px;
+    letter-spacing: 4px;
+
+    color: #c9a65d;
+}
+
+.login-top h2 {
+    font-family: "Cinzel", serif;
+
+    font-size: 36px;
+    font-weight: 500;
+
+    margin: 18px 0 12px;
+}
+
+.login-top p {
+    color: #888;
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   INPUT BOX
+============================== */
+
+.input-box {
+    margin-bottom: 27px;
+}
+
+.input-box label {
+    display: block;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: #d8b56a;
+
+    margin-bottom: 12px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 55px;
+
+    padding: 0 18px;
+
+    background: #141414;
+
+    border: 1px solid #292929;
+    outline: none;
+
+    color: #ffffff;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+.input-box input::placeholder {
+    color: #666;
+}
+
+.input-box input:focus {
+    border-color: #c9a65d;
+
+    box-shadow:
+        0 0 12px rgba(201, 166, 93, 0.12);
+}
+
+
+/* ==============================
+   FORM OPTIONS
+============================== */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 10px 0 35px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #999;
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.remember input {
+    accent-color: #c9a65d;
+    cursor: pointer;
+}
+
+.form-options a {
+    color: #c9a65d;
+
+    font-size: 11px;
+
+    transition: 0.3s;
+}
+
+.form-options a:hover {
+    color: #ffffff;
+}
+
+
+/* ==============================
+   LOGIN BUTTON
+============================== */
+
+.login-btn {
+    width: 100%;
+    height: 58px;
+
+    background: linear-gradient(
+        120deg,
+        #e4c783,
+        #b48a42
+    );
+
+    border: none;
+
+    color: #080808;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    transition: 0.4s;
+}
+
+.button-arrow {
+    font-size: 18px;
+}
+
+.login-btn:hover {
+    background: #f5dfaa;
+
+    box-shadow:
+        0 5px 25px rgba(212, 176, 102, 0.2);
+
+    transform: translateY(-3px);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+
+/* ==============================
+   FORM MESSAGE
+============================== */
+
+.form-message {
+    min-height: 18px;
+
+    margin-top: 12px;
+
+    font-size: 11px;
+    text-align: center;
+}
+
+
+/* ==============================
+   SEPARATOR
+============================== */
+
+.separator {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 30px 0;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #292929;
+}
+
+.separator span {
+    color: #777;
+    font-size: 10px;
+}
+
+
+/* ==============================
+   CREATE ACCOUNT
+============================== */
+
+.create-account {
+    text-align: center;
+}
+
+.create-account p {
+    color: #999;
+
+    font-size: 12px;
+
+    margin-bottom: 15px;
+}
+
+.create-account a {
+    color: #d8b56a;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    border-bottom: 1px solid #d8b56a;
+
+    padding-bottom: 6px;
+
+    transition: 0.3s;
+}
+
+.create-account a:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+
+/* ==============================
+   BOTTOM TEXT
+============================== */
+
+.bottom-text {
+    text-align: center;
+
+    margin-top: 45px;
+    padding-top: 25px;
+
+    border-top: 1px solid #292929;
+}
+
+.bottom-text p {
+    color: #777;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   RIGHT FOOTER
+============================== */
+
+.right-footer {
+    position: absolute;
+
+    bottom: 20px;
+    left: 0;
+
+    width: 100%;
+
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #666;
+
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.right-footer a {
+    color: #666;
+}
+
+.right-footer a:hover {
+    color: #d8b56a;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 1100px) {
+
+    .left-section {
+        width: 50%;
+        padding: 35px;
+    }
+
+    .right-section {
+        width: 50%;
+        padding: 40px 30px;
+    }
+
+    .login-top h2 {
+        font-size: 29px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 4.5vw, 48px);
+    }
+
+    .logo {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .left-section {
+        width: 100%;
+        min-height: 480px;
+
+        padding: 30px 25px;
+
+        background-position: center;
+    }
+
+    .right-section {
+        width: 100%;
+        min-height: auto;
+
+        padding: 65px 25px 90px;
+    }
+
+    .hero-content {
+        margin: 45px 0;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 8vw, 45px);
+    }
+
+    .hero-content p {
+        max-width: 100%;
+    }
+
+    .left-footer {
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 8px;
+    }
+
+    .login-wrapper {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .right-footer {
+        bottom: 20px;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 7px;
+    }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+
+    .left-section {
+        min-height: 420px;
+        padding: 25px 20px;
+    }
+
+    .logo {
+        font-size: 27px;
+        letter-spacing: 4px;
+    }
+
+    .header p {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .hero-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+        line-height: 1.25;
+        margin: 18px 0;
+    }
+
+    .hero-content p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .explore-btn {
+        padding: 14px 18px;
+        font-size: 9px;
+        letter-spacing: 2px;
+        gap: 10px;
+    }
+
+    .right-section {
+        padding: 55px 20px 90px;
+    }
+
+    .login-top {
+        margin-bottom: 35px;
+    }
+
+    .login-top h2 {
+        font-size: 27px;
+    }
+
+    .form-options {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 28px;
+    }
+
+    .login-btn {
+        height: 54px;
+        letter-spacing: 3px;
+    }
+
+    .bottom-text {
+        margin-top: 35px;
+    }
+
+}
+
+
+/* ==============================
+   EXTRA SMALL MOBILE
+============================== */
+
+@media (max-width: 350px) {
+
+    .left-section {
+        padding: 22px 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .left-footer {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .right-section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .login-top h2 {
+        font-size: 24px;
+    }
+
+    .input-box input {
+        height: 50px;
+        padding: 0 12px;
+    }
+
+    .remember,
+    .form-options a {
+        font-size: 10px;
+    }
+
+    .right-footer {
+        padding: 0 12px;
+    }
+
+}

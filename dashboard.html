@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Di-Vine | Customer Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="index.html" class="logo">DI-VINE<span>.</span></a>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="collection.html">COLLECTION</a>
+            <a href="dashboard.html" class="active">DASHBOARD</a>
+        </nav>
+
+        <a href="index.html" class="logout-btn">LOG OUT</a>
+    </header>
+
+
+    <!-- Dashboard Heading -->
+    <section class="welcome-section">
+        <div>
+            <p class="small-title">CUSTOMER PORTAL</p>
+            <h1>Welcome to Your <span>Dashboard.</span></h1>
+            <p>Manage your details and create your fragrance order.</p>
+        </div>
+
+        <div class="customer-badge">
+            <div class="avatar">C</div>
+            <div>
+                <h3>Customer</h3>
+                <p>Premium Member</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-container">
+
+        <!-- Customer Information -->
+        <section class="dashboard-card">
+            <div class="section-heading">
+                <span>01</span>
+                <h2>Personal Information</h2>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>FULL NAME</label>
+                    <input type="text" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label>EMAIL ADDRESS</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label>PHONE NUMBER</label>
+                    <input type="tel" placeholder="01XXXXXXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label>DELIVERY CITY</label>
+                    <select>
+                        <option value="">Select your city</option>
+                        <option>Dhaka</option>
+                        <option>Chittagong</option>
+                        <option>Gazipur</option>
+                        <option>Sylhet</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>DELIVERY ADDRESS</label>
+                    <textarea placeholder="Enter your complete delivery address"></textarea>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Order Information -->
+        <section class="dashboard-card">
+            <div class="section-heading">
+                <span>02</span>
+                <h2>Create Your Order</h2>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>SELECT FRAGRANCE</label>
+                    <select>
+                        <option value="">Choose your fragrance</option>
+                        <option>Villain</option>
+                        <option>Royal Oud</option>
+                        <option>Midnight Rose</option>
+                        <option>Golden Aura</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>FRAGRANCE TYPE</label>
+                    <select>
+                        <option value="">Select fragrance type</option>
+                        <option>For Men</option>
+                        <option>For Women</option>
+                        <option>Unisex</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>QUANTITY</label>
+                    <input type="number" min="1" placeholder="Enter quantity">
+                </div>
+
+                <div class="form-group">
+                    <label>BOTTLE SIZE</label>
+                    <select>
+                        <option value="">Select bottle size</option>
+                        <option>30 ML</option>
+                        <option>50 ML</option>
+                        <option>100 ML</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>ADDITIONAL NOTES</label>
+                    <textarea placeholder="Any special request?"></textarea>
+                </div>
+
+            </div>
+
+            <button type="button" class="order-btn">PLACE YOUR ORDER →</button>
+        </section>
+
+
+        <!-- Payment Information -->
+        <section class="dashboard-card">
+            <div class="section-heading">
+                <span>03</span>
+                <h2>Payment Method</h2>
+            </div>
+
+            <div class="payment-options">
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="cod">
+                    <span>
+                        <strong>Cash on Delivery</strong>
+                        <small>Pay when your order arrives.</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="bkash">
+                    <span>
+                        <strong>bKash</strong>
+                        <small>Pay through bKash.</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="nagad">
+                    <span>
+                        <strong>Nagad</strong>
+                        <small>Pay through Nagad.</small>
+                    </span>
+                </label>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>DI-VINE<span>.</span></h2>
+        <p>ONE SCENT. ENDLESS IMPRESSIONS.</p>
+        <small>© 2026 DI-VINE. ALL RIGHTS RESERVED.</small>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
